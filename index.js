@@ -1,6 +1,5 @@
 const express = require("express");
 const app = express();
-const Emittery = require('emittery-up');
 require("dotenv").config();
 let db = require("./db");
 let routesUser = require("./router/user");

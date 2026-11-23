@@ -11,7 +11,6 @@
 npm-debug.log
 yarn-error.log
 # dotenv environment variables file
-!.env.example
 .env.development.local
 .env.test.local
 .env.production.local
@@ -41,3 +40,6 @@ testem.log
 Thumbs.db
 branch_structure.json
 .gitignore
+
+!.env.example
+config.bat
